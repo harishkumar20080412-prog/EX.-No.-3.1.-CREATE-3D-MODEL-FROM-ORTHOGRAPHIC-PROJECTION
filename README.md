@@ -78,6 +78,7 @@ To create a 3D model from given orthographic projection.
 <img width="700" height="553" alt="image" src="https://github.com/user-attachments/assets/3f6500f0-ed0b-4b82-92ef-aec7744a842d" />
 
 ## Step 7: Create the Cylindrical Extension
+
 1.Select the right-side face of the main body.
 2.Start a new sketch on the selected face
 3.Draw a circle Of 18 mm diameter @18).
@@ -89,6 +90,7 @@ To create a 3D model from given orthographic projection.
 9.Select Join and confirm the operation.
 
 ## Step 8: Apply Final Modifications
+
 1. Inspect the complete model from different viewing angles.
 2. Verify the circular hole and U-shaped slot.
 3. Check the alignment of the cylindrical extension
@@ -108,7 +110,7 @@ To create a 3D model from given orthographic projection.
 6.Adjust the scale and alignment of all views
 7.Ensure that hidden lines and centre lines are displayed correctly.
 
-## Step IO: Add Dimensions and Save the Final Design
+## Step 10: Add Dimensions and Save the Final Design
 
 1.use the Dimension tool to add the required linear dimensions
 2.Add the m 6 circular hole dimension
